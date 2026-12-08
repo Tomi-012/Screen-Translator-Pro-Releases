@@ -1,18 +1,15 @@
-﻿# Screen Translator Pro — Official Android Releases
+﻿# Screen Translator Pro â€” Official Android Releases
 
-Distribusi rilis resmi & auto-update **Screen Translator Pro Mobile** (© 2026 Create By MasTomi).
+Distribusi rilis resmi & auto-update **Screen Translator Pro Mobile** (Â© 2026 Create By MasTomi).
 
-- **Versi Terbaru:** `v1.2.1` (`versionCode = 4`)
+- **Versi Terbaru:** `v1.2.2` (`versionCode = 5`)
 - **Tanggal Rilis:** `2026-12-08`
-- **Download Langsung APK:** [Screen-Translator-Pro-v1.2.1.apk](https://github.com/Tomi-012/Screen-Translator-Pro-Releases/raw/main/Screen-Translator-Pro-v1.2.1.apk)
+- **Download Langsung APK:** [Screen-Translator-Pro-v1.2.2.apk](https://github.com/Tomi-012/Screen-Translator-Pro-Releases/raw/main/Screen-Translator-Pro-v1.2.2.apk)
 - **Manifest Auto-Update:** [update.json](update.json)
 
 ## Perubahan Terbaru
-- Perbaikan koneksi Auto-Update: kini memakai repo rilis publik Screen-Translator-Pro-Releases dengan fallback mirror
-- Perbaikan bug overlay tiba-tiba hilang saat menekan translate di luar aplikasi (perbaikan VSYNC Choreographer background & restore layout)
-- Kecepatan translate dioptimalkan 2x-3x lebih cepat tanpa mengurangi akurasi bubble & terjemahan
-- Kompresi gambar langsung JPEG 86% (1280px) dengan BubbleRefiner lokal tetap resolusi penuh
-- Mode thinking internal AI (Gemini/Qwen/GLM) dimatikan otomatis + fallback aman
-- Pre-warm cache model di latar belakang + Fast-First discovery & fast-fail saat error
+- Fitur baru: Ganti tema warna aplikasi bebas (Sistem / Terang Light Mode / Gelap Dark Mode) langsung di tab Tampilan
+- Perubahan warna tema langsung berlaku seketika termasuk status bar & navigation bar dan tersimpan permanen
+- Sudah mencakup seluruh perbaikan kecepatan translate 2-3x lebih cepat & perbaikan overlay background
 
-> Install/Update langsung menimpa versi sebelumnya tanpa perlu menghapus aplikasi — seluruh data, pengaturan, riwayat, dan API key Anda tetap aman.
+> Install/Update langsung menimpa versi sebelumnya tanpa perlu menghapus aplikasi â€” seluruh data, pengaturan, riwayat, dan API key Anda tetap aman.
