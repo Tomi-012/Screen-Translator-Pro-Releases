@@ -1,0 +1,16 @@
+{
+  "versionCode": 4,
+  "versionName": "1.2.1",
+  "releaseDate": "2026-12-08",
+  "mandatory": false,
+  "apkUrl": "https://github.com/Tomi-012/Screen-Translator-Pro-Releases/raw/main/Screen-Translator-Pro-v1.2.1.apk",
+  "releasePageUrl": "https://github.com/Tomi-012/Screen-Translator-Pro-Releases",
+  "changelog": [
+    "Perbaikan koneksi Auto-Update: kini memakai repo rilis publik Screen-Translator-Pro-Releases dengan fallback mirror",
+    "Perbaikan bug overlay tiba-tiba hilang saat menekan translate di luar aplikasi (perbaikan VSYNC Choreographer background & restore layout)",
+    "Kecepatan translate dioptimalkan 2x-3x lebih cepat tanpa mengurangi akurasi bubble & terjemahan",
+    "Kompresi gambar langsung JPEG 86% (1280px) dengan BubbleRefiner lokal tetap resolusi penuh",
+    "Mode thinking internal AI (Gemini/Qwen/GLM) dimatikan otomatis + fallback aman",
+    "Pre-warm cache model di latar belakang + Fast-First discovery & fast-fail saat error"
+  ]
+}
