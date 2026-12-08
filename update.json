@@ -1,13 +1,13 @@
 {
-  "versionCode": 12,
-  "versionName": "1.1.6",
+  "versionCode": 13,
+  "versionName": "1.1.7",
   "releaseDate": "2026-12-08",
   "mandatory": false,
-  "apkUrl": "https://github.com/Tomi-012/Screen-Translator-Pro-Releases/raw/main/Screen-Translator-Pro-v1.1.6.apk",
+  "apkUrl": "https://github.com/Tomi-012/Screen-Translator-Pro-Releases/raw/main/Screen-Translator-Pro-v1.1.7.apk",
   "releasePageUrl": "https://github.com/Tomi-012/Screen-Translator-Pro-Releases",
   "changelog": [
-    "Deteksi model native multimodal TANPA label vision/vl: membuka nvidia/nemotron-3.5-bolt-e4b (1.3d, IoU 96.3%), nemotron-3-nano-omni (1.3d), minimax-m3.1-flash (5.7d, IoU 95.9%), qwen3.5+/qwen4 lintas provider, serta glm-5.3-flash & glm-5.4",
-    "Mencabut blokir omni mentah (hanya mengecualikan omni-realtime audio) & menambah fallback pesan error thinking bahasa Mandarin pada GLM BigModel",
-    "Pilihan model dropdown lebih lengkap (target 4-6 model cepat untuk NVIDIA/OpenRouter/9Router) dengan tetap menjaga penghematan Magicubes ModelScope + kalibrasi cache v10"
+    "Keamanan Penuh (BYOK / 0 API Key Tertanam): seluruh API key bawaan dihapus 100% dari kode & BuildConfig APK publik — setiap pengguna mengisi API key sendiri dan tersimpan aman terenkripsi AES-256 di perangkat",
+    "Tombol Get Key langsung di setiap provider + auto-simpan API key & cache model terdeteksi saat klik Deteksi Model",
+    "Pembersihan seluruh label Default Bawaan di UI & tombol Bersihkan Cache Model yang aman (tidak menghapus API key yang sudah disimpan)"
   ]
 }
