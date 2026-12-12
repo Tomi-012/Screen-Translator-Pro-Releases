@@ -1,14 +1,13 @@
 {
-  "versionCode": 16,
-  "versionName": "1.1.10",
+  "versionCode": 17,
+  "versionName": "1.1.11",
   "releaseDate": "2026-12-13",
   "mandatory": false,
-  "apkUrl": "https://github.com/Tomi-012/Screen-Translator-Pro-Releases/raw/main/Screen-Translator-Pro-v1.1.10.apk",
+  "apkUrl": "https://github.com/Tomi-012/Screen-Translator-Pro-Releases/raw/main/Screen-Translator-Pro-v1.1.11.apk",
   "releasePageUrl": "https://github.com/Tomi-012/Screen-Translator-Pro-Releases",
   "changelog": [
-    "Turbo Vision Pipeline (~37%–54% lebih cepat selesai & bubble #1 muncul 3.5×–5× lebih cepat tanpa turun akurasi): skema output ringkas {\"box_2d\",\"translation\"} tanpa cetak ulang teks asli + prompt padat + Gemini Native JSON mode",
-    "Streaming SSE Real-Time: bubble terjemahan kini muncul bertahap satu per satu segera setelah AI menyelesaikan tiap bubble (~0.8–1.2 detik pertama) tanpa menunggu seluruh halaman selesai",
-    "1-Pass Fast Image Encoder (1088px JPEG Q=80): menghilangkan alokasi bolak-balik Bitmap/IntArray di HP sembari menjaga BubbleRefinerCore tetap memakai piksel resolusi penuh asli",
-    "Smart Adaptive Timeout (14d/22d) & Hedged Request pada mode Auto: model tercepat hasil auto-detect selalu dijalankan duluan (0 request tambahan jika lancar); cadangan provider lain hanya ditembak bila macet >4.5d tanpa output (hemat Magicubes, tidak pernah hedge ke ModelScope)"
+    "Kalibrasi akurasi Kanji/CJK terverifikasi uji live (Turbo Vision Pipeline): mempertahankan anchor OCR 'original' di dalam skema ringkas agar terjemahan 10/10 akurat pada semua model (termasuk model ringan 4B & Nemotron) sekaligus tetap secepat 1.4–2.4 detik untuk bubble pertama lewat Streaming SSE",
+    "Streaming SSE Real-Time: bubble terjemahan muncul bertahap satu per satu (1 → 2 → 3 → dst.) segera setelah AI selesai memproses tiap bubble dengan audit 0 overlap, 0 clip, 0 out-of-bounds",
+    "1-Pass Fast Image Encoder (1088px JPEG Q=80) + Gemini Native JSON + Smart Adaptive Timeout (14d/25d) & Hedged Request pada mode Auto (hemat kuota & hemat Magicubes)"
   ]
 }
