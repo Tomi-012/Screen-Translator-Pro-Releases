@@ -2,14 +2,14 @@
 
 Distribusi rilis resmi & auto-update **Screen Translator Pro Mobile** (Â© 2026 Create By MasTomi).
 
-- **Versi Terbaru:** `v1.1.7` (`versionCode = 21`)
+- **Versi Terbaru:** `v1.1.8` (`versionCode = 22`)
 - **Tanggal Rilis:** `2026-12-13`
-- **Download Langsung APK:** [Screen-Translator-Pro-v1.1.7.apk](https://github.com/Tomi-012/Screen-Translator-Pro-Releases/raw/main/Screen-Translator-Pro-v1.1.7.apk)
+- **Download Langsung APK:** [Screen-Translator-Pro-v1.1.8.apk](https://github.com/Tomi-012/Screen-Translator-Pro-Releases/raw/main/Screen-Translator-Pro-v1.1.8.apk)
 - **Manifest Auto-Update:** [update.json](update.json)
 
 ## Perubahan Terbaru
-- Perbaikan Total Ukuran Teks & Akurasi Bubble Multi-Bahasa (Jepang, Mandarin, Thailand, Indonesia, Inggris, Korea, Arab, Rusia, Jerman): seluruh batas font kini DP-aware (tidak lagi mengecil jadi titik 3-4sp di layar HP 3x FHD+/QHD+)
-- Wrapping Cerdas Multi-Aksara & Soft-Hyphenation: teks Jepang/Mandarin/Thai tanpa spasi kini terbungkus rapi mengisi bubble dengan ukuran besar & tajam; kata panjang (mis. 'kekalahanmu', 'pertarungan') dipecah rapi dengan tanda hubung '-' seperti lettering komik asli
-- Resolusi OCR Aspect-Aware (~1.45MP Q=85) & Zero-Peek Refiner: gambar HP tinggi 9:20 tetap tajam (lebar ~808px bukan 489px) sehingga ejaan nama & dialog akurat tanpa typo, serta kotak teks non-closed & oval menutup 100% huruf asli tanpa mengintip
+- Presisi Penempatan Bubble Lintas Provider: deteksi otomatis koordinat piksel vs normalisasi 0..1000 (auto-coord-fix) sehingga model VLM seperti 9Router/GPT-5 tidak lagi menumpuk bubble di sisi kiri pada layar HP 9:20
+- Component-Isolated BFS Anti-Bocor: setiap benih BFS diuji terpisah sehingga kotak VLM yang sedikit melewati border hitam tidak pernah bocor keluar ke gambar atau gagal menempel pada kotak narasi/oval tinggi
+- Akurasi Bentuk & Anti-Potong Kata Pendek: kotak narasi persegi & bubble tepi panel tidak lagi salah menjadi oval; kata pendek ('HUH?', 'Mengapa...', 'Makanan') selalu utuh tanpa terpotong tengah huruf; serta status bar & navigasi HP otomatis diabaikan
 
 > Install/Update langsung menimpa versi sebelumnya tanpa perlu menghapus aplikasi â€” seluruh data, pengaturan, riwayat, dan API key Anda tetap aman.
